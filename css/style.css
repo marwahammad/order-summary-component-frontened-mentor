@@ -1,0 +1,36 @@
+body {
+  background-color: hsl(225, 100%, 94%);
+}
+
+section.order-summary {
+  background-color: hsl(225, 100%, 98%);
+}
+a{
+  text-decoration: none;
+}
+.change-btn{
+  color: hsl(245, 75%, 52%);
+text-decoration: underline;
+}
+.payment-btn{
+  color:#fff;
+  background-color: hsl(245, 75%, 52%);
+  padding: 5px 20px;
+}
+.cancel-btn{
+  color: hsl(224, 23%, 55%);
+}
+
+.gray-clr{
+  color: hsl(224, 23%, 55%);
+}
+
+.gray-bg{
+  background-color:hsl(225, 100%, 94%)
+}
+
+
+
+.change-btn:hover , .cancel-btn:hover , .payment-btn:hover{
+  opacity: 0.6;
+}
